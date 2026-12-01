@@ -104,3 +104,94 @@ footer {
     font-size: 25px;
     margin-bottom: 10px;
 }
+@media (max-width: 600px) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    min-height: 100dvh;
+  }
+
+  main {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0 14px;
+  }
+
+  h1 {
+    max-width: 100%;
+    font-size: clamp(24px, 7vw, 34px);
+    line-height: 1.12;
+    margin: 24px 0;
+  }
+
+  h2,
+  h3,
+  p,
+  figcaption {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  h2,
+  h3 {
+    font-size: 16px;
+    line-height: 1.42;
+  }
+
+  .menu {
+    top: 10px;
+    left: 10px;
+  }
+
+  .menu-trigger {
+    align-items: flex-start;
+    font-size: 18px;
+  }
+
+  .menu-trigger img {
+    height: 72px;
+  }
+
+  .menu-links {
+    align-items: flex-start;
+    box-sizing: border-box;
+    max-width: 45vw;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 10px;
+  }
+
+  .menu-links a {
+    font-size: 18px;
+    line-height: 1.2;
+  }
+
+  .image,
+  .image img {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .image {
+    margin: 18px auto;
+  }
+
+  .image img {
+    width: min(300px, 100%);
+    height: auto;
+  }
+
+  header h4,
+  footer h4 {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0 12px;
+    font-size: clamp(16px, 4.5vw, 20px);
+  }
+}
