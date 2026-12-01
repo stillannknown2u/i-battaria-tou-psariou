@@ -16,6 +16,10 @@ body{
     align-items: center;
     text-align: center;
     font-family: "xiaomara";
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    
 }
 header {
     h4 {
@@ -100,3 +104,80 @@ h1 {
 
 .menu:not([open]) .menu-links {
   display: none; }
+@media (max-width: 600px) {
+  body {
+    min-height: 100dvh;
+    justify-content: flex-start;
+  }
+
+  header h4,
+  footer h4 {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    margin-inline: 0;
+    padding-inline: 12px;
+    font-size: clamp(16px, 4.5vw, 20px);
+    line-height: 1.25;
+  }
+
+  main {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 16px;
+    padding-inline: 14px;
+  }
+
+  h1 {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 24px 0;
+    font-size: clamp(26px, 8vw, 36px);
+    line-height: 1.12;
+    overflow-wrap: anywhere;
+  }
+
+  main h2 {
+    max-width: 100%;
+    font-size: 17px;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  main h2 a {
+    color: inherit;
+    overflow-wrap: anywhere;
+  }
+
+  .menu {
+    top: 10px;
+    left: 10px;
+  }
+
+  .menu-trigger {
+    align-items: flex-start;
+    font-size: 18px;
+  }
+
+  .menu-trigger img {
+    height: 72px;
+  }
+
+  .menu-links {
+    align-items: flex-start;
+    box-sizing: border-box;
+    max-width: 45vw;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 10px;
+  }
+
+  .menu-links a {
+    max-width: 100%;
+    font-size: 18px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+}
